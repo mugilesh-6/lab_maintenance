@@ -1,0 +1,12 @@
+# Environment and secrets
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+frontend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
