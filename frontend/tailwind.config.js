@@ -9,7 +9,7 @@ export default {
           deep: '#0d551f',
           sidebar: '#d30f9c',
           primary: '#1D5B49',
-          hover: '#164638',
+          hover: '#cd249a',
           soft: '#E7EFEA',
         },
         gold: {
