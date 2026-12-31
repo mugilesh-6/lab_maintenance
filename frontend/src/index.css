@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-canvas text-ink dark:bg-canvas-dark dark:text-ink-dark;
+  }
+
+  * {
+    @apply border-line dark:border-line-dark;
+  }
+}
+
+@layer components {
+  .lp-card {
+    @apply rounded-xl border border-line bg-surface shadow-card dark:border-line-dark dark:bg-surface-dark;
+  }
+
+  .lp-input {
+    @apply w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-secondary/70 transition-colors focus:border-emerald-primary focus:outline-none focus:ring-2 focus:ring-emerald-primary/15 disabled:cursor-not-allowed disabled:opacity-60 dark:border-line-dark dark:bg-surface-elevated dark:text-ink-dark dark:placeholder:text-ink-dark-secondary/70 dark:focus:border-gold dark:focus:ring-gold/20;
+  }
+
+  .lp-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-secondary dark:text-ink-dark-secondary;
+  }
+
+  .lp-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-primary px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-hover focus:outline-none focus:ring-2 focus:ring-emerald-primary/30 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .lp-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-canvas focus:outline-none focus:ring-2 focus:ring-emerald-primary/20 disabled:cursor-not-allowed disabled:opacity-60 dark:border-line-dark dark:bg-surface-elevated dark:text-ink-dark dark:hover:bg-line-dark;
+  }
+
+  .lp-btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-4 py-2.5 text-sm font-semibold text-emerald-deep transition-colors hover:bg-gold-light focus:outline-none focus:ring-2 focus:ring-gold/40 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .lp-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-rose-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-rose-700 focus:outline-none focus:ring-2 focus:ring-rose-500/30 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-line dark:bg-line-dark;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-ink-secondary/40;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
