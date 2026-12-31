@@ -6,7 +6,7 @@ export default {
     extend: {
       colors: {
         emerald: {
-          deep: '#e359b2',
+          deep: '#0d551f',
           sidebar: '#1913dc',
           primary: '#1D5B49',
           hover: '#164638',
