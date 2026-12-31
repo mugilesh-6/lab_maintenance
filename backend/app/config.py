@@ -35,8 +35,8 @@ class Settings(BaseSettings):
     SEED_DEMO_DATA: bool = True
 
     # Files & Static SPA
-    UPLOAD_DIR: str = str(Path(__file__).resolve().parents[3] / "uploads")
-    FRONTEND_DIST_DIR: str = str(Path(__file__).resolve().parents[3] / "frontend" / "dist")
+    UPLOAD_DIR: str = str(Path(__file__).resolve().parents[1] / "uploads")
+    FRONTEND_DIST_DIR: str = str(Path(__file__).resolve().parents[1] / "frontend" / "dist")
     MAX_UPLOAD_SIZE_MB: int = 5
 
     # Smart Escalation SLAs (hours)
