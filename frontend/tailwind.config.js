@@ -7,7 +7,7 @@ export default {
       colors: {
         emerald: {
           deep: '#0d551f',
-          sidebar: '#1913dc',
+          sidebar: '#dc13a3',
           primary: '#1D5B49',
           hover: '#164638',
           soft: '#E7EFEA',
